@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "🔗 Smart Link Preview",
+  "version": "1.0.0",
+  "description": "右键点击任意链接，显示网页预览信息。支持标题、描述、图片、发布者等。",
+  "permissions": [
+    "contextMenus",
+    "scripting",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Smart Link Preview"
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  }
+}

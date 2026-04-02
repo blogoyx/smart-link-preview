@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Link Preview</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 水平调节条（右边） -->
+    <div class="resize-handle-horizontal" id="resizeHorizontal"></div>
+
+    <div class="container">
+        <div class="header">
+            <h1>🔗 Link Preview</h1>
+            <p class="subtitle">右键点击链接选择"预览链接"</p>
+        </div>
+
+        <div class="content" id="content">
+            <div class="empty-state">
+                <p>👆 右键点击任何链接</p>
+                <p class="small-text">然后选择"预览此链接"</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <a href="#" id="settingsBtn" class="footer-link">⚙️ 设置</a>
+            <a href="https://github.com" target="_blank" class="footer-link">📖 帮助</a>
+        </div>
+    </div>
+
+    <!-- 竖直调节条（底部） -->
+    <div class="resize-handle" id="resizeVertical"></div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
